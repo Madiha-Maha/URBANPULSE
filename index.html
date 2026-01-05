@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanPulse | Smart City Intelligence</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body class="landing">
+    <header class="nav">
+        <h1>
+            <a href="index.html" class="logo">UrbanPulse</a>
+        </h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="report.html">Report Incident</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <h2>Smarter Cities Start with You</h2>
+        <p>Report issues. Track progress. Improve urban life. </p>
+        <a class="cta" href="report.html">Get Started</a>
+    </section>
+</body>
+</html>
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Incident | UrbanPulse</title>
+    <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+    <header class="nav">
+        <h1>
+            <a href="index.html" class="logo">UrbanPulse</a>
+            
+        </h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="admin.html">Admin</a>
+
+        </nav>
+    </header>
+    <h2 class="page-title">Report a City Issue</h2>
+    <form id="incidentForm" class="card">
+        <input type="text" id="title" placeholder="Issue Title" required />
+        <select id="category" >
+            <option>Pothole</option>
+            <option>Street Light</option>
+            <option>Water Leakage</option>
+            <option>Garbage</option>
+        </select>
+        <textarea id="description" placeholder="Describe the issue" required></textarea>
+        <button type="submit">Submit Report</button>
+    </form>
+    <script src="app.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | UrbanPulse</title>
+    <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+    <header class="nav">
+        <h1>
+            <a href="index.html" class="logo">UrbanPulse</a>
+
+        </h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="report.html">Report</a>
+            <a href="admin.html">Admin</a>
+
+        </nav>
+    </header>
+    <h2 class="page-title">City Insights</h2>
+    <div class="stats">
+        <div class="stat-card">
+            <h3>Total Reports</h3>
+            <span id="totalCount">0</span>
+        </div>
+    </div>
+    <script src="app.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel | UrbanPulse</title>
+    <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+    <header class="nav">
+        <h1>
+            <a href="index.html" class="logo">UrbanPulse</a>
+            
+        </h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="report.html">Report</a>
+            <a href="dashboard.html">Dashboard</a>
+
+        </nav>
+    </header>
+    <h2 class="page-title">Admin Review</h2>
+    <ul id="incidentList" class="card"></ul>
+    <script src="app.js"></script>
+
+</body>
+</html>
